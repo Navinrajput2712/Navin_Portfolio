@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.env*.local
+.DS_Store
+portfolio-next.tar.gz
+portfolio.zip
+pre-redesign-backup.tar.gz
+.env
+.claude/
